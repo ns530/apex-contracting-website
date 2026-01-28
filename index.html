@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Professional general contracting company offering residential and commercial construction, renovation, and design services.">
+    <title>Apex General Contracting - Professional Construction Services</title>
+
+    <!-- External Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Font Awesome Icons via CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Roboto:wght@300;400;500;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- ========== HEADER SECTION ========== -->
+    <header class="header" id="header">
+        <nav class="nav container">
+            <!-- Logo -->
+            <a href="#" class="nav__logo">
+                <i class="fas fa-hard-hat"></i> APEX CONTRACTING
+            </a>
+
+            <!-- Navigation Menu -->
+            <div class="nav__menu" id="nav-menu">
+                <ul class="nav__list">
+                    <li class="nav__item">
+                        <a href="#home" class="nav__link active-link">Home</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#services" class="nav__link">Services</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#portfolio" class="nav__link">Portfolio</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#testimonials" class="nav__link">Testimonials</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#contact" class="nav__link">Contact</a>
+                    </li>
+                </ul>
+
+                <!-- Close button for mobile -->
+                <div class="nav__close" id="nav-close">
+                    <i class="fas fa-times"></i>
+                </div>
+            </div>
+
+            <!-- Hamburger Toggle button for mobile -->
+            <div class="nav__toggle" id="nav-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <!-- ========== MAIN CONTENT ========== -->
+    <main class="main">
+
+        <!-- ========== HERO BANNER SECTION ========== -->
+        <section class="hero" id="home">
+            <div class="hero__container container">
+                <div class="hero__content">
+                    <h1 class="hero__title">
+                        Building Your <span class="highlight">Dreams</span><br>
+                        Into Reality
+                    </h1>
+                    <p class="hero__description">
+                        Professional construction and renovation services with over 25 years of excellence.
+                        We transform your vision into exceptional structures.
+                    </p>
+                    <div class="hero__buttons">
+                        <a href="#contact" class="btn btn-primary">Get a Free Quote</a>
+                        <a href="#portfolio" class="btn btn-secondary">View Our Work</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== SERVICES SECTION ========== -->
+        <section class="services section" id="services">
+            <div class="container">
+                <div class="section__header">
+                    <h2 class="section__title">Our Services</h2>
+                    <p class="section__subtitle">
+                        Comprehensive construction solutions tailored to your needs
+                    </p>
+                </div>
+
+                <div class="services__grid">
+                    <!-- Service Card 1 -->
+                    <div class="service__card">
+                        <div class="service__icon">
+                            <img src="images/service-renovation.png" alt="Home Renovation Icon">
+                        </div>
+                        <h3 class="service__title">Home Renovation</h3>
+                        <p class="service__description">
+                            Transform your existing space with expert renovation services. From kitchens to full home
+                            makeovers.
+                        </p>
+                    </div>
+
+                    <!-- Service Card 2 -->
+                    <div class="service__card">
+                        <div class="service__icon">
+                            <img src="images/service-design.png" alt="Design & Planning Icon">
+                        </div>
+                        <h3 class="service__title">Design & Planning</h3>
+                        <p class="service__description">
+                            Professional architectural design and project planning to bring your vision to life
+                            efficiently.
+                        </p>
+                    </div>
+
+                    <!-- Service Card 3 -->
+                    <div class="service__card">
+                        <div class="service__icon">
+                            <img src="images/service-repair.png" alt="Repair Services Icon">
+                        </div>
+                        <h3 class="service__title">Repair Services</h3>
+                        <p class="service__description">
+                            Expert repair and maintenance services for residential and commercial properties of all
+                            sizes.
+                        </p>
+                    </div>
+
+                    <!-- Service Card 4 -->
+                    <div class="service__card">
+                        <div class="service__icon">
+                            <img src="images/service-commercial.png" alt="Commercial Construction Icon">
+                        </div>
+                        <h3 class="service__title">Commercial Construction</h3>
+                        <p class="service__description">
+                            Large-scale commercial building projects delivered on time and within budget with quality
+                            craftsmanship.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== PORTFOLIO SECTION ========== -->
+        <section class="portfolio section" id="portfolio">
+            <div class="container">
+                <div class="section__header">
+                    <h2 class="section__title">Our Portfolio</h2>
+                    <p class="section__subtitle">
+                        Recent projects showcasing our expertise and commitment to excellence
+                    </p>
+                </div>
+
+                <div class="portfolio__grid">
+                    <!-- Portfolio Item 1 -->
+                    <div class="portfolio__item" data-category="residential">
+                        <img src="images/portfolio-residence1.png" alt="Modern Luxury Residence" class="portfolio__img">
+                        <div class="portfolio__overlay">
+                            <h3 class="portfolio__title">Modern Luxury Residence</h3>
+                            <p class="portfolio__category">Residential Construction</p>
+                            <button class="portfolio__btn" data-img="images/portfolio-residence1.png">
+                                <i class="fas fa-search-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Portfolio Item 2 -->
+                    <div class="portfolio__item" data-category="residential">
+                        <img src="images/portfolio-kitchen.jpg" alt="Kitchen Renovation" class="portfolio__img">
+                        <div class="portfolio__overlay">
+                            <h3 class="portfolio__title">Kitchen Renovation</h3>
+                            <p class="portfolio__category">Home Remodeling</p>
+                            <button class="portfolio__btn" data-img="images/portfolio-kitchen.jpg">
+                                <i class="fas fa-search-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Portfolio Item 3 -->
+                    <div class="portfolio__item" data-category="commercial">
+                        <img src="images/portfolio-commercial.jpg" alt="Office Building" class="portfolio__img">
+                        <div class="portfolio__overlay">
+                            <h3 class="portfolio__title">Downtown Office Complex</h3>
+                            <p class="portfolio__category">Commercial Construction</p>
+                            <button class="portfolio__btn" data-img="images/portfolio-commercial.jpg">
+                                <i class="fas fa-search-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Portfolio Item 4 -->
+                    <div class="portfolio__item" data-category="residential">
+                        <img src="images/portfolio-bathroom.jpg" alt="Bathroom Remodel" class="portfolio__img">
+                        <div class="portfolio__overlay">
+                            <h3 class="portfolio__title">Luxury Bathroom Suite</h3>
+                            <p class="portfolio__category">Bathroom Remodeling</p>
+                            <button class="portfolio__btn" data-img="images/portfolio-bathroom.jpg">
+                                <i class="fas fa-search-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Portfolio Item 5 -->
+                    <div class="portfolio__item" data-category="residential">
+                        <img src="images/portfolio-house.jpg" alt="Custom Home Build" class="portfolio__img">
+                        <div class="portfolio__overlay">
+                            <h3 class="portfolio__title">Custom Family Home</h3>
+                            <p class="portfolio__category">New Construction</p>
+                            <button class="portfolio__btn" data-img="images/portfolio-house.jpg">
+                                <i class="fas fa-search-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Portfolio Item 6 -->
+                    <div class="portfolio__item" data-category="commercial">
+                        <img src="images/portfolio-retail.jpg" alt="Retail Space" class="portfolio__img">
+                        <div class="portfolio__overlay">
+                            <h3 class="portfolio__title">Retail Plaza Development</h3>
+                            <p class="portfolio__category">Commercial Build-Out</p>
+                            <button class="portfolio__btn" data-img="images/portfolio-retail.jpg">
+                                <i class="fas fa-search-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Lightbox Modal -->
+        <div class="lightbox" id="lightbox">
+            <span class="lightbox__close" id="lightbox-close">&times;</span>
+            <img class="lightbox__img" id="lightbox-img" src="" alt="Portfolio Image">
+        </div>
+
+        <!-- ========== TESTIMONIALS SECTION ========== -->
+        <section class="testimonials section" id="testimonials">
+            <div class="container">
+                <div class="section__header">
+                    <h2 class="section__title">Client Testimonials</h2>
+                    <p class="section__subtitle">
+                        What our satisfied clients say about our work
+                    </p>
+                </div>
+
+                <div class="testimonials__grid">
+                    <!-- Testimonial 1 -->
+                    <div class="testimonial__card">
+                        <div class="testimonial__rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial__text">
+                            "Apex Contracting transformed our outdated kitchen into a modern masterpiece. Their
+                            attention
+                            to detail and professionalism was outstanding. Highly recommended!"
+                        </p>
+                        <div class="testimonial__author">
+                            <div class="testimonial__avatar">
+                                <i class="fas fa-user"></i>
+                            </div>
+                            <div class="testimonial__info">
+                                <h4 class="testimonial__name">Sarah Johnson</h4>
+                                <p class="testimonial__role">Homeowner</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Testimonial 2 -->
+                    <div class="testimonial__card">
+                        <div class="testimonial__rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial__text">
+                            "We hired Apex for our commercial building project. They delivered on time, within budget,
+                            and exceeded our expectations. True professionals!"
+                        </p>
+                        <div class="testimonial__author">
+                            <div class="testimonial__avatar">
+                                <i class="fas fa-user"></i>
+                            </div>
+                            <div class="testimonial__info">
+                                <h4 class="testimonial__name">Michael Chen</h4>
+                                <p class="testimonial__role">Business Owner</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Testimonial 3 -->
+                    <div class="testimonial__card">
+                        <div class="testimonial__rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial__text">
+                            "From design to completion, Apex made our dream home a reality. Their expertise and
+                            craftsmanship are unmatched. We couldn't be happier!"
+                        </p>
+                        <div class="testimonial__author">
+                            <div class="testimonial__avatar">
+                                <i class="fas fa-user"></i>
+                            </div>
+                            <div class="testimonial__info">
+                                <h4 class="testimonial__name">Emily Rodriguez</h4>
+                                <p class="testimonial__role">Homeowner</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== CONTACT SECTION ========== -->
+        <section class="contact section" id="contact">
+            <div class="container">
+                <div class="section__header">
+                    <h2 class="section__title">Get In Touch</h2>
+                    <p class="section__subtitle">
+                        Ready to start your project? Contact us for a free consultation
+                    </p>
+                </div>
+
+                <div class="contact__container">
+                    <!-- Contact Information -->
+                    <div class="contact__info">
+                        <div class="contact__info-item">
+                            <div class="contact__icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="contact__details">
+                                <h3 class="contact__label">Address</h3>
+                                <p class="contact__text">123 Construction Ave<br>Building City, BC 12345</p>
+                            </div>
+                        </div>
+
+                        <div class="contact__info-item">
+                            <div class="contact__icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="contact__details">
+                                <h3 class="contact__label">Phone</h3>
+                                <p class="contact__text">(555) 123-4567</p>
+                            </div>
+                        </div>
+
+                        <div class="contact__info-item">
+                            <div class="contact__icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact__details">
+                                <h3 class="contact__label">Email</h3>
+                                <p class="contact__text">info@apexcontracting.com</p>
+                            </div>
+                        </div>
+
+                        <div class="contact__info-item">
+                            <div class="contact__icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div class="contact__details">
+                                <h3 class="contact__label">Business Hours</h3>
+                                <p class="contact__text">Mon - Fri: 8:00 AM - 6:00 PM<br>Sat: 9:00 AM - 3:00 PM</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form -->
+                    <form class="contact__form" id="contact-form">
+                        <div class="form__group">
+                            <label for="name" class="form__label">
+                                <i class="fas fa-user"></i> Full Name
+                            </label>
+                            <input type="text" id="name" name="name" class="form__input" placeholder="Your full name"
+                                required>
+                            <span class="form__error" id="name-error"></span>
+                        </div>
+
+                        <div class="form__group">
+                            <label for="email" class="form__label">
+                                <i class="fas fa-envelope"></i> Email Address
+                            </label>
+                            <input type="email" id="email" name="email" class="form__input"
+                                placeholder="your.email@example.com" required>
+                            <span class="form__error" id="email-error"></span>
+                        </div>
+
+                        <div class="form__group">
+                            <label for="phone" class="form__label">
+                                <i class="fas fa-phone"></i> Phone Number
+                            </label>
+                            <input type="tel" id="phone" name="phone" class="form__input" placeholder="(555) 123-4567">
+                        </div>
+
+                        <div class="form__group">
+                            <label for="message" class="form__label">
+                                <i class="fas fa-comment"></i> Message
+                            </label>
+                            <textarea id="message" name="message" class="form__input form__textarea"
+                                placeholder="Tell us about your project..." rows="5" required></textarea>
+                            <span class="form__error" id="message-error"></span>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-block">
+                            <i class="fas fa-paper-plane"></i> Send Message
+                        </button>
+
+                        <div class="form__success" id="form-success">
+                            <i class="fas fa-check-circle"></i> Thank you! Your message has been sent successfully.
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ========== FOOTER SECTION ========== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__grid">
+                <!-- Company Info -->
+                <div class="footer__section">
+                    <h3 class="footer__title">
+                        <i class="fas fa-hard-hat"></i> APEX CONTRACTING
+                    </h3>
+                    <p class="footer__description">
+                        Building excellence since 1998. Your trusted partner for all construction needs.
+                    </p>
+                    <div class="footer__social">
+                        <a href="#" class="footer__social-link" aria-label="Facebook">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="footer__social-link" aria-label="Twitter">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="footer__social-link" aria-label="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="footer__social-link" aria-label="LinkedIn">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="footer__section">
+                    <h3 class="footer__title">Quick Links</h3>
+                    <ul class="footer__list">
+                        <li><a href="#home" class="footer__link">Home</a></li>
+                        <li><a href="#services" class="footer__link">Services</a></li>
+                        <li><a href="#portfolio" class="footer__link">Portfolio</a></li>
+                        <li><a href="#testimonials" class="footer__link">Testimonials</a></li>
+                        <li><a href="#contact" class="footer__link">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Services -->
+                <div class="footer__section">
+                    <h3 class="footer__title">Our Services</h3>
+                    <ul class="footer__list">
+                        <li><a href="#services" class="footer__link">Home Renovation</a></li>
+                        <li><a href="#services" class="footer__link">Design & Planning</a></li>
+                        <li><a href="#services" class="footer__link">Repair Services</a></li>
+                        <li><a href="#services" class="footer__link">Commercial Construction</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="footer__section">
+                    <h3 class="footer__title">Contact Us</h3>
+                    <ul class="footer__contact">
+                        <li>
+                            <i class="fas fa-map-marker-alt"></i>
+                            123 Construction Ave<br>Building City, BC 12345
+                        </li>
+                        <li>
+                            <i class="fas fa-phone"></i>
+                            (555) 123-4567
+                        </li>
+                        <li>
+                            <i class="fas fa-envelope"></i>
+                            info@apexcontracting.com
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer__bottom">
+                <p class="footer__copyright">
+                    &copy; 2026 Apex General Contracting. All Rights Reserved. |
+                    <a href="#" class="footer__link">Privacy Policy</a> |
+                    <a href="#" class="footer__link">Terms of Service</a>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-top" id="scroll-top" aria-label="Scroll to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- External JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
